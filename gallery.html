@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Gallery — Gym Bean Fitness Studio</title>
+  <link rel="stylesheet" href="gallery.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow+Condensed:wght@300;400;600;700&family=Playfair+Display:ital@1&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- CURSOR -->
+  <div class="cursor"          id="cursor"></div>
+  <div class="cursor-follower" id="cursor-follower"></div>
+
+  <!-- ══════════ NAVBAR ══════════ -->
+  <nav class="navbar" id="navbar">
+    <a href="index.html" class="nav-logo">GYM BEAN FITNESS STUDIO</a>
+    <button class="hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="index.html"    class="nav-item">Home</a></li>
+      <li><a href="about.html"    class="nav-item">About Our Culture</a></li>
+      <li><a href="services.html" class="nav-item">Services</a></li>
+      <li><a href="packages.html" class="nav-item">Packages</a></li>
+      <li><a href="gallery.html"  class="nav-item active">Gallery</a></li>
+      <li><a href="transformation.html"             class="nav-item">Transformation</a></li>
+      <li><a href="contact.html"             class="nav-item">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- ══════════ HERO ══════════ -->
+  <section class="gal-hero">
+    <div class="gal-hero-bg">
+      <img src="gym13.png" alt="Gymbean Fitness Studio exterior"/>
+      <div class="gal-hero-overlay"></div>
+    </div>
+    <div class="gal-hero-content">
+      <p class="eyebrow">GYM BEAN FITNESS STUDIO</p>
+      <h1 class="gal-hero-title">
+        <span class="line">OUR</span>
+        <span class="line gold">GALLERY</span>
+      </h1>
+      <p class="gal-hero-sub">A visual tour of our world-class facility — real equipment, real space, real results.</p>
+    </div>
+    <div class="hero-scroll-indicator">
+      <span>SCROLL</span>
+      <div class="scroll-line"></div>
+    </div>
+    
+  </section>
+
+  <!-- ══════════ MARQUEE ══════════ -->
+  <div class="marquee-strip">
+    <div class="marquee-track">
+      <span>STRENGTH ZONE &nbsp;·&nbsp;</span>
+      <span>CARDIO FLOOR &nbsp;·&nbsp;</span>
+      <span>FREE WEIGHTS &nbsp;·&nbsp;</span>
+      <span>POWER RACKS &nbsp;·&nbsp;</span>
+      <span>TREADMILLS &nbsp;·&nbsp;</span>
+      <span>PREMIUM SPACE &nbsp;·&nbsp;</span>
+      <span>STRENGTH ZONE &nbsp;·&nbsp;</span>
+      <span>CARDIO FLOOR &nbsp;·&nbsp;</span>
+      <span>FREE WEIGHTS &nbsp;·&nbsp;</span>
+      <span>POWER RACKS &nbsp;·&nbsp;</span>
+      <span>TREADMILLS &nbsp;·&nbsp;</span>
+      <span>PREMIUM SPACE &nbsp;·&nbsp;</span>
+    </div>
+  </div>
+
+  <!-- ══════════ FILTER TABS ══════════ -->
+  <div class="filter-bar reveal-fade">
+    <button class="ftab active" data-filter="all">All Photos</button>
+    <button class="ftab" data-filter="floor">Gym Floor</button>
+    <button class="ftab" data-filter="equipment">Equipment</button>
+    <button class="ftab" data-filter="exterior">Exterior</button>
+  </div>
+
+  <!-- ══════════ MASONRY GALLERY ══════════ -->
+  <section class="gallery-section">
+
+    <!-- ROW 1 — 1 wide + 2 tall -->
+    <div class="gal-item wide reveal-gal" style="--gi:0"
+         data-filter="floor"
+         data-title="Strength Training Floor"
+         data-desc="Our main strength floor packed with cable machines, benches, and a full rack of commercial-grade Viva Force equipment. Every member gets space to train without waiting.">
+      <img src="gym1.png" alt="Strength Training Floor"/>
+      <div class="gal-caption">
+        <span class="cap-tag">Gym Floor</span>
+        <h3>Strength Training Floor</h3>
+        <p>Cable machines · Benches · Viva Force equipment</p>
+        <span class="cap-arrow">→</span>
+      </div>
+    </div>
+
+    <div class="gal-item tall reveal-gal" style="--gi:1"
+         data-filter="equipment"
+         data-title="Viva Force Dumbbell Rack"
+         data-desc="A full set of Viva Force rubber hex dumbbells ranging from 5 kg to 50 kg, neatly racked and always accessible. Precision-cast for balance and durability.">
+      <img src="gym4.png" alt="Viva Force Dumbbells"/>
+      <div class="gal-caption">
+        <span class="cap-tag">Equipment</span>
+        <h3>Viva Force Dumbbells</h3>
+        <p>5 kg – 50 kg · Full rubber hex range</p>
+        <span class="cap-arrow">→</span>
+      </div>
+    </div>
+
+    <div class="gal-item tall reveal-gal" style="--gi:2"
+         data-filter="floor"
+         data-title="Cardio & Machine Zone"
+         data-desc="The cardio and multi-machine zone featuring ellipticals, cycles, lat pulldowns, and cable stations — arranged for flow and maximum floor visibility through full-length mirrors.">
+      <img src="gym2.png" alt="Cardio and Machine Zone"/>
+      <div class="gal-caption">
+        <span class="cap-tag">Gym Floor</span>
+        <h3>Cardio & Machine Zone</h3>
+        <p>Ellipticals · Cycles · Cable stations</p>
+        <span class="cap-arrow">→</span>
+      </div>
+    </div>
+
+    <!-- ROW 2 — 3 equal -->
+    <div class="gal-item reveal-gal" style="--gi:3"
+         data-filter="floor"
+         data-title="Grand Opening Day"
+         data-desc="Gym Bean Fitness Studio on its opening day — balloons, fresh equipment, and a spotless floor ready to welcome its first members. The beginning of something extraordinary.">
+      <img src="gym7.png" alt="Opening Day"/>
+      <div class="gal-caption">
+        <span class="cap-tag">Gym Floor</span>
+        <h3>Grand Opening Day</h3>
+        <p>Fresh setup · Opening day celebration</p>
+        <span class="cap-arrow">→</span>
+      </div>
+    </div>
+
+    <div class="gal-item reveal-gal" style="--gi:4"
+         data-filter="floor"
+         data-title="Full Gym Panorama"
+         data-desc="A wide-angle view of the main training hall — full-wall mirrors, power racks, benches, and dumbbell stations visible from end to end. Spacious, clean, and energised.">
+      <img src="gym5.png" alt="Full Gym Panorama"/>
+      <div class="gal-caption">
+        <span class="cap-tag">Gym Floor</span>
+        <h3>Full Gym Panorama</h3>
+        <p>Power racks · Mirrors · Benches</p>
+        <span class="cap-arrow">→</span>
+      </div>
+    </div>
+
+    <div class="gal-item reveal-gal" style="--gi:5"
+         data-filter="floor"
+         data-title="Free Weights & Benches"
+         data-desc="The free weights area with adjustable benches, a dumbbell rack, and ample floor space. Ideal for compound lifts, isolation work, and functional strength movements.">
+      <img src="gym6.png" alt="Free Weights Area"/>
+      <div class="gal-caption">
+        <span class="cap-tag">Gym Floor</span>
+        <h3>Free Weights & Benches</h3>
+        <p>Adjustable benches · Dumbbell station</p>
+        <span class="cap-arrow">→</span>
+      </div>
+    </div>
+
+    <!-- ROW 3 — 2 tall + 1 wide -->
+    <div class="gal-item tall reveal-gal" style="--gi:6"
+         data-filter="equipment"
+         data-title="Premium Treadmills"
+         data-desc="Two state-of-the-art commercial treadmills with touchscreen displays, speeds up to 22 km/h and 15% incline. Built for serious runners and casual walkers alike.">
+      <img src="gym9.png" alt="Treadmills"/>
+      <div class="gal-caption">
+        <span class="cap-tag">Equipment</span>
+        <h3>Premium Treadmills</h3>
+        <p>0–22 km/h · 15% incline · Touchscreen</p>
+        <span class="cap-arrow">→</span>
+      </div>
+    </div>
+
+    <div class="gal-item tall reveal-gal" style="--gi:7"
+         data-filter="equipment"
+         data-title="Elliptical Cross Trainers"
+         data-desc="Low-impact, high-efficiency elliptical trainers perfect for cardio conditioning, fat burn, and recovery training — with smooth resistance levels and ergonomic handles.">
+      <img src="gym8.png" alt="Ellipticals"/>
+      <div class="gal-caption">
+        <span class="cap-tag">Equipment</span>
+        <h3>Elliptical Cross Trainers</h3>
+        <p>Low impact · Full body cardio</p>
+        <span class="cap-arrow">→</span>
+      </div>
+    </div>
+
+    <div class="gal-item wide reveal-gal" style="--gi:8"
+         data-filter="floor"
+         data-title="Night Ambience — LED Ceiling"
+         data-desc="Dramatic diagonal LED strip lighting across the ceiling creates an immersive training atmosphere after dark. The mirrors multiply the effect for a truly motivating space.">
+      <img src="gym3.png" alt="LED Ceiling Ambience"/>
+      <div class="gal-caption">
+        <span class="cap-tag">Gym Floor</span>
+        <h3>Night Ambience</h3>
+        <p>LED strip ceiling · Mirror walls · Midnight training</p>
+        <span class="cap-arrow">→</span>
+      </div>
+    </div>
+
+    <!-- ROW 4 — 3 equal -->
+    <div class="gal-item reveal-gal" style="--gi:9"
+         data-filter="equipment"
+         data-title="Power Rack & Squat Station"
+         data-desc="Heavy-duty power racks with pull-up bars, safety catchers, and barbell storage — built for squats, bench press, deadlifts and Olympic lifting with full safety.">
+      <img src="gym11.png" alt="Power Rack"/>
+      <div class="gal-caption">
+        <span class="cap-tag">Equipment</span>
+        <h3>Power Rack Station</h3>
+        <p>Pull-up bar · Safety catchers · Full Olympic rig</p>
+        <span class="cap-arrow">→</span>
+      </div>
+    </div>
+
+    <div class="gal-item reveal-gal" style="--gi:10"
+         data-filter="equipment"
+         data-title="Squat Rack & Bench Setup"
+         data-desc="Dedicated squat rack with flat and incline benches, barbell storage, and plate tree — everything in arm's reach for an uninterrupted strength session.">
+      <img src="gym12.png" alt="Squat Rack Setup"/>
+      <div class="gal-caption">
+        <span class="cap-tag">Equipment</span>
+        <h3>Squat Rack & Bench Setup</h3>
+        <p>Flat bench · Incline bench · Plate storage</p>
+        <span class="cap-arrow">→</span>
+      </div>
+    </div>
+
+    <div class="gal-item reveal-gal" style="--gi:11"
+         data-filter="floor"
+         data-title="Pre-Launch Setup"
+         data-desc="Behind the scenes of Gym Bean's setup phase — benches being aligned, dumbbells racked, and the floor laid fresh. Every detail was carefully planned before opening day.">
+      <img src="gym14.png" alt="Pre-Launch Setup"/>
+      <div class="gal-caption">
+        <span class="cap-tag">Gym Floor</span>
+        <h3>Pre-Launch Setup</h3>
+        <p>Behind the scenes · Setup day</p>
+        <span class="cap-arrow">→</span>
+      </div>
+    </div>
+
+    <!-- ROW 5 — 1 wide + 1 -->
+    <div class="gal-item wide reveal-gal" style="--gi:12"
+         data-filter="exterior"
+         data-title="Gymbean Fitness Studio — Exterior"
+         data-desc="The iconic illuminated facade of Gymbean Fitness Studio at night. Our premium location is unmistakable — a beacon for fitness in the city, open and welcoming all members.">
+      <img src="gym13.png" alt="Gymbean Exterior"/>
+      <div class="gal-caption">
+        <span class="cap-tag">Exterior</span>
+        <h3>Gymbean Fitness Studio</h3>
+        <p>Illuminated facade · Premium Chennai location</p>
+        <span class="cap-arrow">→</span>
+      </div>
+    </div>
+
+    <div class="gal-item reveal-gal" style="--gi:13"
+         data-filter="floor"
+         data-title="Open Floor — Cardio View"
+         data-desc="A bright, open floor view looking towards the cardio section — treadmills, cycles, and ellipticals lined up in front of large windows overlooking natural greenery.">
+      <img src="gym10.png" alt="Open Floor Cardio View"/>
+      <div class="gal-caption">
+        <span class="cap-tag">Gym Floor</span>
+        <h3>Open Floor — Cardio View</h3>
+        <p>Natural light · Garden view · Cardio row</p>
+        <span class="cap-arrow">→</span>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- ══════════ LIGHTBOX ══════════ -->
+  <div class="lightbox" id="lightbox">
+    <button class="lb-close" id="lb-close">✕</button>
+    <button class="lb-prev"  id="lb-prev">&#8592;</button>
+    <button class="lb-next"  id="lb-next">&#8594;</button>
+    <div class="lb-inner">
+      <div class="lb-img-wrap">
+        <img src="" alt="" id="lb-img"/>
+      </div>
+      <div class="lb-info">
+        <span class="lb-tag" id="lb-tag"></span>
+        <h2 id="lb-title"></h2>
+        <p  id="lb-desc"></p>
+        <div class="lb-counter" id="lb-counter"></div>
+      </div>
+    </div>
+  </div>
+  <div class="lightbox-backdrop" id="lb-backdrop"></div>
+
+  <!-- ══════════ CTA ══════════ -->
+  <section class="gal-cta reveal-fade">
+    <div class="gal-cta-inner">
+      <p class="section-label">VISIT US IN PERSON</p>
+      <h2>See It <span>Live.</span></h2>
+      <p>Photos don't do it justice. Come in for a free tour and your first 7 days on us.</p>
+      <div class="cta-btns">
+        <a href="#" class="btn btn-primary">Book Free Tour</a>
+        <a href="packages.html" class="btn btn-ghost">View Packages</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════ FOOTER ══════════ -->
+  <footer class="footer">
+    <div class="footer-logo">GYM BEAN <span>FITNESS STUDIO</span></div>
+    <p class="footer-tagline">Forge Your Legacy · Est. 2015</p>
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">Culture</a>
+      <a href="services.html">Services</a>
+      <a href="packages.html">Packages</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="#">Contact</a>
+    </div>
+    <p class="footer-copy">© 2026 Gym Bean Fitness Studio. All rights reserved.</p>
+  </footer>
+
+  <script src="gallery.js"></script>
+</body>
+</html>

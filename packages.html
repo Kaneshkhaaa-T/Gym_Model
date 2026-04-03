@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Packages — Gym Bean Fitness Studio</title>
+  <link rel="stylesheet" href="packages.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow+Condensed:wght@300;400;600;700&family=Playfair+Display:ital@1&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- CURSOR -->
+  <div class="cursor"          id="cursor"></div>
+  <div class="cursor-follower" id="cursor-follower"></div>
+
+  <!-- ══════════ NAVBAR ══════════ -->
+  <nav class="navbar" id="navbar">
+    <a href="index.html" class="nav-logo">GYM BEAN FITNESS STUDIO</a>
+    <button class="hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="index.html"    class="nav-item">Home</a></li>
+      <li><a href="about.html"    class="nav-item">About Our Culture</a></li>
+      <li><a href="services.html" class="nav-item">Services</a></li>
+      <li><a href="packages.html" class="nav-item active">Packages</a></li>
+      <li><a href="gallery.html"             class="nav-item">Gallery</a></li>
+      <li><a href="transformation.html"             class="nav-item">Transformation</a></li>
+      <li><a href="contact.html"             class="nav-item">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- ══════════ HERO ══════════ -->
+  <section class="pkg-hero">
+    <div class="pkg-hero-bg">
+      <img src="https://images.unsplash.com/photo-1517963879433-6ad2b056d712?w=1600&q=80" alt="Packages hero"/>
+      <div class="pkg-hero-overlay"></div>
+    </div>
+    <div class="pkg-hero-content">
+      <p class="eyebrow">GYM BEAN FITNESS STUDIO</p>
+      <h1 class="pkg-hero-title">
+        <span class="line">CHOOSE YOUR</span>
+        <span class="line gold">PLAN.</span>
+      </h1>
+      <p class="pkg-hero-sub">Flexible membership plans designed for every goal, every budget, and every fitness level — from first-timers to elite athletes.</p>
+    </div>
+    <div class="hero-scroll-indicator">
+      <span>SCROLL</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ══════════ MARQUEE ══════════ -->
+  <div class="marquee-strip">
+    <div class="marquee-track">
+      <span>BEGINNER &nbsp;·&nbsp;</span>
+      <span>BODY BUILDING &nbsp;·&nbsp;</span>
+      <span>WITH TRAINER &nbsp;·&nbsp;</span>
+      <span>WITHOUT TRAINER &nbsp;·&nbsp;</span>
+      <span>WEIGHT LOSS &nbsp;·&nbsp;</span>
+      <span>ELITE &nbsp;·&nbsp;</span>
+      <span>BEGINNER &nbsp;·&nbsp;</span>
+      <span>BODY BUILDING &nbsp;·&nbsp;</span>
+      <span>WITH TRAINER &nbsp;·&nbsp;</span>
+      <span>WITHOUT TRAINER &nbsp;·&nbsp;</span>
+      <span>WEIGHT LOSS &nbsp;·&nbsp;</span>
+      <span>ELITE &nbsp;·&nbsp;</span>
+    </div>
+  </div>
+
+  <!-- ══════════ BILLING TOGGLE ══════════ -->
+  <section class="billing-toggle-section reveal-fade">
+    <div class="billing-header">
+      <p class="section-label">FLEXIBLE PRICING</p>
+      <h2 class="section-heading">Choose Your <span>Duration</span></h2>
+      <p class="section-sub">Switch between billing cycles. Save up to 30% with an annual plan.</p>
+    </div>
+    <div class="billing-switch-wrap">
+      <span class="bill-label" id="lbl-3m">3 Months</span>
+      <button class="billing-switch" id="billing-switch" aria-label="Toggle billing" data-mode="3m">
+        <span class="switch-knob"></span>
+      </button>
+      <span class="bill-label" id="lbl-annual">Annual <em class="save-badge">SAVE 30%</em></span>
+    </div>
+  </section>
+
+  <!-- ══════════ PLANS: WITHOUT TRAINER ══════════ -->
+  <section class="plans-section" id="without-trainer">
+    <div class="plans-header reveal-fade">
+      <p class="section-label">SELF-GUIDED MEMBERSHIPS</p>
+      <h2 class="section-heading">Without <span>Trainer</span></h2>
+      <p class="section-sub">Full gym floor access, equipment, group classes, and facilities — all in your hands. Perfect if you know your routine or prefer to train independently.</p>
+    </div>
+
+    <div class="plans-grid">
+
+      <!-- STARTER -->
+      <div class="plan-card reveal-card" style="--i:0" data-plan="starter">
+        <div class="plan-top">
+          <div class="plan-badge-wrap">
+            <span class="plan-tag">Without Trainer</span>
+          </div>
+          <h3 class="plan-name">Starter</h3>
+          <p class="plan-type">Beginner · Self-Guided</p>
+          <div class="plan-price">
+            <div class="price-3m active">
+              <span class="currency">₹</span>
+              <span class="amount">2,499</span>
+              <span class="period">/ 3 months</span>
+            </div>
+            <div class="price-annual">
+              <span class="currency">₹</span>
+              <span class="amount">6,999</span>
+              <span class="period">/ year</span>
+            </div>
+          </div>
+          <p class="plan-result-tag">🎯 Goal: Build gym habit · Lose first 5 kg</p>
+        </div>
+        <div class="plan-divider"></div>
+        <ul class="plan-features">
+          <li class="yes">Full gym floor access (6 AM – 10 PM)</li>
+          <li class="yes">All cardio equipment</li>
+          <li class="yes">Free weights &amp; machines</li>
+          <li class="yes">2 group classes per week</li>
+          <li class="yes">Locker room &amp; shower access</li>
+          <li class="yes">Free parking (car &amp; bike)</li>
+          <li class="no">Personal trainer sessions</li>
+          <li class="no">Customised workout plan</li>
+          <li class="no">Diet &amp; nutrition plan</li>
+          <li class="no">Body composition analysis</li>
+        </ul>
+        <div class="plan-training-time">
+          <span class="tt-label">Recommended Training Time</span>
+          <span class="tt-value">45 – 60 min · 3× / week</span>
+        </div>
+        <div class="plan-result">
+          <span class="result-label">Expected Results in 3 Months</span>
+          <p>Improved stamina, 3–6 kg weight reduction, better posture, and a consistent gym habit built from ground up.</p>
+        </div>
+        <a href="#" class="plan-btn">Get Started</a>
+      </div>
+
+      <!-- CLASSIC -->
+      <div class="plan-card popular reveal-card" style="--i:1" data-plan="classic">
+        <div class="popular-ribbon">MOST POPULAR</div>
+        <div class="plan-top">
+          <div class="plan-badge-wrap">
+            <span class="plan-tag">Without Trainer</span>
+          </div>
+          <h3 class="plan-name">Classic</h3>
+          <p class="plan-type">Intermediate · Self-Guided</p>
+          <div class="plan-price">
+            <div class="price-3m active">
+              <span class="currency">₹</span>
+              <span class="amount">3,999</span>
+              <span class="period">/ 3 months</span>
+            </div>
+            <div class="price-annual">
+              <span class="currency">₹</span>
+              <span class="amount">11,999</span>
+              <span class="period">/ year</span>
+            </div>
+          </div>
+          <p class="plan-result-tag">🎯 Goal: Weight loss · Toning · Fitness</p>
+        </div>
+        <div class="plan-divider"></div>
+        <ul class="plan-features">
+          <li class="yes">Full gym floor access (5 AM – 11 PM)</li>
+          <li class="yes">All cardio equipment</li>
+          <li class="yes">Free weights, cables &amp; machines</li>
+          <li class="yes">Unlimited group classes</li>
+          <li class="yes">Locker room &amp; shower access</li>
+          <li class="yes">Free parking (car &amp; bike)</li>
+          <li class="yes">1 starter program guide</li>
+          <li class="yes">Steam room &amp; sauna access</li>
+          <li class="no">Personal trainer sessions</li>
+          <li class="no">Diet &amp; nutrition plan</li>
+        </ul>
+        <div class="plan-training-time">
+          <span class="tt-label">Recommended Training Time</span>
+          <span class="tt-value">60 – 75 min · 4× / week</span>
+        </div>
+        <div class="plan-result">
+          <span class="result-label">Expected Results in 3 Months</span>
+          <p>6–10 kg fat loss, noticeable muscle tone, increased energy levels, and improved cardiovascular endurance.</p>
+        </div>
+        <a href="#" class="plan-btn">Get Started</a>
+      </div>
+
+      <!-- UNLIMITED -->
+      <div class="plan-card reveal-card" style="--i:2" data-plan="unlimited">
+        <div class="plan-top">
+          <div class="plan-badge-wrap">
+            <span class="plan-tag">Without Trainer</span>
+          </div>
+          <h3 class="plan-name">Unlimited</h3>
+          <p class="plan-type">Advanced · Self-Guided</p>
+          <div class="plan-price">
+            <div class="price-3m active">
+              <span class="currency">₹</span>
+              <span class="amount">5,499</span>
+              <span class="period">/ 3 months</span>
+            </div>
+            <div class="price-annual">
+              <span class="currency">₹</span>
+              <span class="amount">15,999</span>
+              <span class="period">/ year</span>
+            </div>
+          </div>
+          <p class="plan-result-tag">🎯 Goal: Peak performance · Athlete training</p>
+        </div>
+        <div class="plan-divider"></div>
+        <ul class="plan-features">
+          <li class="yes">24/7 gym floor access</li>
+          <li class="yes">All equipment — no restrictions</li>
+          <li class="yes">Unlimited group classes</li>
+          <li class="yes">CrossFit &amp; functional zone access</li>
+          <li class="yes">Steam room &amp; cold plunge pool</li>
+          <li class="yes">Free parking (car &amp; bike)</li>
+          <li class="yes">Monthly fitness assessment</li>
+          <li class="yes">Member app with workout logs</li>
+          <li class="no">Personal trainer sessions</li>
+          <li class="no">Diet &amp; nutrition plan</li>
+        </ul>
+        <div class="plan-training-time">
+          <span class="tt-label">Recommended Training Time</span>
+          <span class="tt-value">75 – 90 min · 5× / week</span>
+        </div>
+        <div class="plan-result">
+          <span class="result-label">Expected Results in 3 Months</span>
+          <p>Significant strength gains, 8–14 kg transformation, competitive fitness benchmarks met, and measurable body recomposition.</p>
+        </div>
+        <a href="#" class="plan-btn">Get Started</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══════════ DIVIDER ══════════ -->
+  <div class="section-divider reveal-fade">
+    <div class="divider-line"></div>
+    <span>TRAINER-LED PLANS</span>
+    <div class="divider-line"></div>
+  </div>
+
+  <!-- ══════════ PLANS: WITH TRAINER ══════════ -->
+  <section class="plans-section trainer-plans" id="with-trainer">
+    <div class="plans-header reveal-fade">
+      <p class="section-label">COACHED MEMBERSHIPS</p>
+      <h2 class="section-heading">With <span>Trainer</span></h2>
+      <p class="section-sub">Expert-led training with personalised programs, real-time coaching, nutrition planning, and regular progress reviews — for those who want maximum, measurable results.</p>
+    </div>
+
+    <div class="plans-grid">
+
+      <!-- BEGINNER COACHED -->
+      <div class="plan-card reveal-card" style="--i:0" data-plan="beginner-coached">
+        <div class="plan-top">
+          <div class="plan-badge-wrap">
+            <span class="plan-tag trainer-tag">With Trainer</span>
+          </div>
+          <h3 class="plan-name">Beginner <span class="coached-chip">Coached</span></h3>
+          <p class="plan-type">Beginner · 1-on-1 Guided</p>
+          <div class="plan-price">
+            <div class="price-3m active">
+              <span class="currency">₹</span>
+              <span class="amount">6,999</span>
+              <span class="period">/ 3 months</span>
+            </div>
+            <div class="price-annual">
+              <span class="currency">₹</span>
+              <span class="amount">19,999</span>
+              <span class="period">/ year</span>
+            </div>
+          </div>
+          <p class="plan-result-tag">🎯 Goal: Learn correct form · Build base fitness</p>
+        </div>
+        <div class="plan-divider"></div>
+        <ul class="plan-features">
+          <li class="yes">Full gym access (6 AM – 10 PM)</li>
+          <li class="yes">3 personal trainer sessions / week</li>
+          <li class="yes">Customised beginner workout plan</li>
+          <li class="yes">Form correction &amp; technique coaching</li>
+          <li class="yes">Monthly body composition analysis</li>
+          <li class="yes">Basic diet plan included</li>
+          <li class="yes">Unlimited group classes</li>
+          <li class="yes">Free parking (car &amp; bike)</li>
+          <li class="no">Advanced nutrition planning</li>
+          <li class="no">Contest / event prep</li>
+        </ul>
+        <div class="plan-training-time">
+          <span class="tt-label">Training Time</span>
+          <span class="tt-value">60 min sessions · 3× / week (PT) + 2× self</span>
+        </div>
+        <div class="plan-result">
+          <span class="result-label">Expected Results in 3 Months</span>
+          <p>Master proper form on all major lifts, lose 5–8 kg, increase strength by 40–60%, and build a rock-solid fitness foundation.</p>
+        </div>
+        <a href="#" class="plan-btn trainer-btn">Enroll Now</a>
+      </div>
+
+      <!-- WEIGHT LOSS -->
+      <div class="plan-card reveal-card" style="--i:1" data-plan="weight-loss">
+        <div class="plan-top">
+          <div class="plan-badge-wrap">
+            <span class="plan-tag trainer-tag">With Trainer</span>
+          </div>
+          <h3 class="plan-name">Weight Loss <span class="coached-chip">Coached</span></h3>
+          <p class="plan-type">All Levels · Fat Burn Focus</p>
+          <div class="plan-price">
+            <div class="price-3m active">
+              <span class="currency">₹</span>
+              <span class="amount">8,499</span>
+              <span class="period">/ 3 months</span>
+            </div>
+            <div class="price-annual">
+              <span class="currency">₹</span>
+              <span class="amount">24,999</span>
+              <span class="period">/ year</span>
+            </div>
+          </div>
+          <p class="plan-result-tag">🎯 Goal: Maximum fat loss · Body sculpting</p>
+        </div>
+        <div class="plan-divider"></div>
+        <ul class="plan-features">
+          <li class="yes">Full gym access (5 AM – 11 PM)</li>
+          <li class="yes">4 personal trainer sessions / week</li>
+          <li class="yes">HIIT + cardio + strength program</li>
+          <li class="yes">Certified nutritionist diet plan</li>
+          <li class="yes">Weekly weight &amp; measurement tracking</li>
+          <li class="yes">Bi-weekly body fat % analysis</li>
+          <li class="yes">Unlimited group classes</li>
+          <li class="yes">Steam room &amp; sauna access</li>
+          <li class="yes">Progress photo tracking</li>
+          <li class="no">Contest / event prep</li>
+        </ul>
+        <div class="plan-training-time">
+          <span class="tt-label">Training Time</span>
+          <span class="tt-value">45 – 60 min · 5× / week (4 PT + 1 self)</span>
+        </div>
+        <div class="plan-result">
+          <span class="result-label">Expected Results in 3 Months</span>
+          <p>8–15 kg fat loss, dramatic improvement in body shape, increased stamina, and a fully restructured diet that becomes lifestyle.</p>
+        </div>
+        <a href="#" class="plan-btn trainer-btn">Enroll Now</a>
+      </div>
+
+      <!-- BODY BUILDING -->
+      <div class="plan-card popular reveal-card" style="--i:2" data-plan="bodybuilding">
+        <div class="popular-ribbon gold-ribbon">BEST RESULTS</div>
+        <div class="plan-top">
+          <div class="plan-badge-wrap">
+            <span class="plan-tag trainer-tag">With Trainer</span>
+          </div>
+          <h3 class="plan-name">Body Building <span class="coached-chip">Coached</span></h3>
+          <p class="plan-type">Intermediate–Advanced · Hypertrophy</p>
+          <div class="plan-price">
+            <div class="price-3m active">
+              <span class="currency">₹</span>
+              <span class="amount">10,999</span>
+              <span class="period">/ 3 months</span>
+            </div>
+            <div class="price-annual">
+              <span class="currency">₹</span>
+              <span class="amount">31,999</span>
+              <span class="period">/ year</span>
+            </div>
+          </div>
+          <p class="plan-result-tag">🎯 Goal: Muscle hypertrophy · Stage-ready physique</p>
+        </div>
+        <div class="plan-divider"></div>
+        <ul class="plan-features">
+          <li class="yes">24/7 gym access</li>
+          <li class="yes">5 personal trainer sessions / week</li>
+          <li class="yes">Periodised hypertrophy program</li>
+          <li class="yes">Advanced sports nutrition plan</li>
+          <li class="yes">Weekly body composition analysis</li>
+          <li class="yes">Supplement guidance &amp; protocol</li>
+          <li class="yes">Posing &amp; symmetry coaching</li>
+          <li class="yes">Progress photo &amp; video reviews</li>
+          <li class="yes">Steam room, sauna &amp; cold plunge</li>
+          <li class="yes">Priority class booking</li>
+        </ul>
+        <div class="plan-training-time">
+          <span class="tt-label">Training Time</span>
+          <span class="tt-value">90 – 120 min · 6× / week (5 PT + 1 self)</span>
+        </div>
+        <div class="plan-result">
+          <span class="result-label">Expected Results in 3 Months</span>
+          <p>4–8 kg lean muscle added, dramatic visual transformation, competition-ready physique development, and complete dietary discipline.</p>
+        </div>
+        <a href="#" class="plan-btn trainer-btn">Enroll Now</a>
+      </div>
+
+      <!-- ELITE PERFORMANCE -->
+      <div class="plan-card elite reveal-card" style="--i:3" data-plan="elite">
+        <div class="elite-ribbon">⚡ ELITE</div>
+        <div class="plan-top">
+          <div class="plan-badge-wrap">
+            <span class="plan-tag trainer-tag elite-tag">Elite</span>
+          </div>
+          <h3 class="plan-name">Elite Performance <span class="coached-chip">Coached</span></h3>
+          <p class="plan-type">Athletes &amp; Competitors · Full Service</p>
+          <div class="plan-price">
+            <div class="price-3m active">
+              <span class="currency">₹</span>
+              <span class="amount">16,999</span>
+              <span class="period">/ 3 months</span>
+            </div>
+            <div class="price-annual">
+              <span class="currency">₹</span>
+              <span class="amount">49,999</span>
+              <span class="period">/ year</span>
+            </div>
+          </div>
+          <p class="plan-result-tag">🎯 Goal: Athletic peak · Competition prep</p>
+        </div>
+        <div class="plan-divider"></div>
+        <ul class="plan-features">
+          <li class="yes">24/7 VIP gym access</li>
+          <li class="yes">Daily personal trainer availability</li>
+          <li class="yes">Fully periodised 12-week program</li>
+          <li class="yes">Dedicated sports nutritionist (1-on-1)</li>
+          <li class="yes">Daily performance tracking</li>
+          <li class="yes">Advanced body scanning (DEXA-style)</li>
+          <li class="yes">Full contest / event preparation</li>
+          <li class="yes">Physiotherapy consultation (2× / month)</li>
+          <li class="yes">Priority access to all facilities</li>
+          <li class="yes">Exclusive member lounge access</li>
+        </ul>
+        <div class="plan-training-time">
+          <span class="tt-label">Training Time</span>
+          <span class="tt-value">120 min · 6× / week · All sessions coached</span>
+        </div>
+        <div class="plan-result">
+          <span class="result-label">Expected Results in 3 Months</span>
+          <p>Peak athletic conditioning, contest-ready physique, maximum strength benchmarks hit, and a complete lifestyle transformation with ongoing coach accountability.</p>
+        </div>
+        <a href="#" class="plan-btn elite-btn">Enroll Now</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══════════ COMPARISON TABLE ══════════ -->
+  <section class="compare-section reveal-fade">
+    <div class="compare-header">
+      <p class="section-label">SIDE BY SIDE</p>
+      <h2 class="section-heading">Plan <span>Comparison</span></h2>
+    </div>
+    <div class="compare-scroll">
+      <table class="compare-table">
+        <thead>
+          <tr>
+            <th class="feature-col">Feature</th>
+            <th>Starter</th>
+            <th>Classic</th>
+            <th>Unlimited</th>
+            <th class="trainer-col">Beginner<br/>Coached</th>
+            <th class="trainer-col">Weight<br/>Loss</th>
+            <th class="trainer-col highlight-col">Body<br/>Building</th>
+            <th class="trainer-col">Elite</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="feature-col">Gym Access Hours</td>
+            <td>6a–10p</td><td>5a–11p</td><td>24 / 7</td>
+            <td>6a–10p</td><td>5a–11p</td>
+            <td class="highlight-col">24 / 7</td><td>24 / 7 VIP</td>
+          </tr>
+          <tr>
+            <td class="feature-col">Personal Trainer</td>
+            <td class="no-cell">✗</td><td class="no-cell">✗</td><td class="no-cell">✗</td>
+            <td class="yes-cell">3× / wk</td><td class="yes-cell">4× / wk</td>
+            <td class="highlight-col yes-cell">5× / wk</td><td class="yes-cell">Daily</td>
+          </tr>
+          <tr>
+            <td class="feature-col">Custom Program</td>
+            <td class="no-cell">✗</td><td class="no-cell">✗</td><td class="no-cell">✗</td>
+            <td class="yes-cell">✓</td><td class="yes-cell">✓</td>
+            <td class="highlight-col yes-cell">✓</td><td class="yes-cell">✓</td>
+          </tr>
+          <tr>
+            <td class="feature-col">Nutrition Plan</td>
+            <td class="no-cell">✗</td><td class="no-cell">✗</td><td class="no-cell">✗</td>
+            <td class="yes-cell">Basic</td><td class="yes-cell">Full</td>
+            <td class="highlight-col yes-cell">Advanced</td><td class="yes-cell">1-on-1</td>
+          </tr>
+          <tr>
+            <td class="feature-col">Group Classes</td>
+            <td>2 / wk</td><td class="yes-cell">Unlimited</td><td class="yes-cell">Unlimited</td>
+            <td class="yes-cell">Unlimited</td><td class="yes-cell">Unlimited</td>
+            <td class="highlight-col yes-cell">Priority</td><td class="yes-cell">Priority</td>
+          </tr>
+          <tr>
+            <td class="feature-col">Body Analysis</td>
+            <td class="no-cell">✗</td><td class="no-cell">✗</td>
+            <td>Monthly</td><td>Monthly</td>
+            <td>Bi-weekly</td>
+            <td class="highlight-col yes-cell">Weekly</td><td class="yes-cell">Daily</td>
+          </tr>
+          <tr>
+            <td class="feature-col">Sauna &amp; Steam</td>
+            <td class="no-cell">✗</td><td class="no-cell">✗</td>
+            <td class="yes-cell">✓</td><td class="no-cell">✗</td>
+            <td class="yes-cell">✓</td>
+            <td class="highlight-col yes-cell">✓</td><td class="yes-cell">✓</td>
+          </tr>
+          <tr>
+            <td class="feature-col">3-Month Price</td>
+            <td>₹2,499</td><td>₹3,999</td><td>₹5,499</td>
+            <td>₹6,999</td><td>₹8,499</td>
+            <td class="highlight-col gold-cell">₹10,999</td><td>₹16,999</td>
+          </tr>
+          <tr>
+            <td class="feature-col">Annual Price</td>
+            <td>₹6,999</td><td>₹11,999</td><td>₹15,999</td>
+            <td>₹19,999</td><td>₹24,999</td>
+            <td class="highlight-col gold-cell">₹31,999</td><td>₹49,999</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- ══════════ FAQ ══════════ -->
+  <section class="faq-section reveal-fade">
+    <div class="faq-header">
+      <p class="section-label">GOT QUESTIONS?</p>
+      <h2 class="section-heading">Frequently <span>Asked</span></h2>
+    </div>
+    <div class="faq-grid">
+      <div class="faq-item">
+        <button class="faq-q">Can I upgrade my plan later? <span>+</span></button>
+        <div class="faq-a">Absolutely. You can upgrade or downgrade your plan at any time. The price difference is prorated and adjusted to your next billing cycle.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Is there a registration fee? <span>+</span></button>
+        <div class="faq-a">No joining fee, no hidden charges. The price shown is all you pay. We also offer a free 7-day trial for first-time members — no credit card needed.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Can I freeze my membership? <span>+</span></button>
+        <div class="faq-a">Yes. Members on 3-month or annual plans can freeze their membership for up to 30 days per year due to travel, illness, or personal reasons.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">What if I want to change my trainer? <span>+</span></button>
+        <div class="faq-a">No problem at all. If you feel your personality or goals don't align with your assigned trainer, we'll reassign you to another certified coach free of charge.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Do group class schedules change? <span>+</span></button>
+        <div class="faq-a">Class schedules are updated quarterly to add new classes and adjust timings. Active members are notified 2 weeks in advance via the member app and WhatsApp.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Is the annual plan refundable? <span>+</span></button>
+        <div class="faq-a">Annual plans are partially refundable within the first 30 days. After that, the remaining months can be transferred to a friend or family member.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════ CTA ══════════ -->
+  <section class="pkg-cta reveal-fade">
+    <div class="pkg-cta-bg">
+      <img src="https://images.unsplash.com/photo-1549060279-7e168fcee0c2?w=1600&q=80" alt="CTA"/>
+      <div class="pkg-cta-overlay"></div>
+    </div>
+    <div class="pkg-cta-inner">
+      <p class="section-label">START TODAY</p>
+      <h2>First 7 Days<br/><span>Absolutely Free.</span></h2>
+      <p>No credit card. No contracts. Just show up.</p>
+      <div class="cta-btns">
+        <a href="#" class="btn btn-primary">Claim Free Trial</a>
+        <a href="services.html" class="btn btn-ghost">Explore Services</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════ FOOTER ══════════ -->
+  <footer class="footer">
+    <div class="footer-logo">GYM BEAN <span>FITNESS STUDIO</span></div>
+    <p class="footer-tagline">Forge Your Legacy · Est. 2015</p>
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">Culture</a>
+      <a href="services.html">Services</a>
+      <a href="packages.html">Packages</a>
+      <a href="#">Contact</a>
+    </div>
+    <p class="footer-copy">© 2026 Gym Bean Fitness Studio. All rights reserved.</p>
+  </footer>
+
+  <script src="packages.js"></script>
+</body>
+</html>

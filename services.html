@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Services — Gym Bean Fitness Studio</title>
+  <link rel="stylesheet" href="services.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow+Condensed:wght@300;400;600;700&family=Playfair+Display:ital@1&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- CURSOR -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursor-follower"></div>
+
+  <!-- ══════════ NAVBAR ══════════ -->
+  <nav class="navbar" id="navbar">
+    <a href="index.html" class="nav-logo">GYM BEAN FITNESS STUDIO</a>
+    <button class="hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="index.html"  class="nav-item">Home</a></li>
+      <li><a href="about.html" class="nav-item">About Our Culture</a></li>
+      <li><a href="services.html" class="nav-item active">Services</a></li>
+      <li><a href="packages.html"          class="nav-item">Packages</a></li>
+      <li><a href="gallery.html"          class="nav-item">Gallery</a></li>
+      <li><a href="transformation.html"          class="nav-item">Transformation</a></li>
+      <li><a href="contact.html"          class="nav-item">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- ══════════ HERO ══════════ -->
+  <section class="svc-hero">
+    <div class="svc-hero-bg">
+      <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=1600&q=80" alt="Gym Bean Services"/>
+      <div class="svc-hero-overlay"></div>
+    </div>
+    <div class="svc-hero-content">
+      <p class="eyebrow">GYM BEAN FITNESS STUDIO</p>
+      <h1 class="svc-hero-title">
+        <span class="line">OUR</span>
+        <span class="line gold">SERVICES</span>
+      </h1>
+      <p class="svc-hero-sub">World-class equipment · Expert trainers · Flexible schedules · Premium facilities</p>
+    </div>
+    <div class="hero-scroll-indicator">
+      <span>SCROLL</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ══════════ MARQUEE ══════════ -->
+  <div class="marquee-strip">
+    <div class="marquee-track">
+      <span>EQUIPMENT &nbsp;·&nbsp;</span>
+      <span>TRAINERS &nbsp;·&nbsp;</span>
+      <span>SCHEDULE &nbsp;·&nbsp;</span>
+      <span>PARKING &nbsp;·&nbsp;</span>
+      <span>STRENGTH &nbsp;·&nbsp;</span>
+      <span>CARDIO &nbsp;·&nbsp;</span>
+      <span>EQUIPMENT &nbsp;·&nbsp;</span>
+      <span>TRAINERS &nbsp;·&nbsp;</span>
+      <span>SCHEDULE &nbsp;·&nbsp;</span>
+      <span>PARKING &nbsp;·&nbsp;</span>
+      <span>STRENGTH &nbsp;·&nbsp;</span>
+      <span>CARDIO &nbsp;·&nbsp;</span>
+    </div>
+  </div>
+
+  <!-- ══════════ EQUIPMENT ══════════ -->
+  <section class="section equip-section" id="equipment">
+    <div class="section-intro reveal-fade">
+      <p class="section-label">WHAT WE HAVE</p>
+      <h2 class="section-heading">World-Class <span>Equipment</span></h2>
+      <p class="section-sub">Over 200 pieces of premium, commercial-grade fitness equipment spread across 12,000 sq ft of training floor — everything you need under one roof.</p>
+    </div>
+
+    <!-- Category tabs -->
+    <div class="equip-tabs reveal-fade">
+      <button class="etab active" data-cat="all">All</button>
+      <button class="etab" data-cat="strength">Strength</button>
+      <button class="etab" data-cat="cardio">Cardio</button>
+      <button class="etab" data-cat="functional">Functional</button>
+      <button class="etab" data-cat="recovery">Recovery</button>
+    </div>
+
+    <div class="equip-grid" id="equip-grid">
+
+      <!-- STRENGTH -->
+      <div class="equip-card reveal-card" style="--i:0" data-cat="strength">
+        <div class="equip-img">
+          <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?w=600&q=80" alt="Barbells & Free Weights"/>
+          <span class="equip-badge">Strength</span>
+        </div>
+        <div class="equip-body">
+          <h3>Barbells &amp; Free Weights</h3>
+          <p>Olympic barbells (10–50 kg), dumbbells (2–60 kg), EZ curl bars, hex bars, and kettlebells from 4–48 kg. Full range for every lifting goal.</p>
+          <div class="equip-specs">
+            <span>20 Olympic Bars</span>
+            <span>60 Dumbbell Pairs</span>
+            <span>30 Kettlebells</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="equip-card reveal-card" style="--i:1" data-cat="strength">
+        <div class="equip-img">
+          <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=600&q=80" alt="Power Racks"/>
+          <span class="equip-badge">Strength</span>
+        </div>
+        <div class="equip-body">
+          <h3>Power Racks &amp; Squat Stations</h3>
+          <p>8 dedicated power racks with safety bars, band pegs, dip handles, and pull-up bars. All fitted with weight plate storage and adjustable J-hooks.</p>
+          <div class="equip-specs">
+            <span>8 Power Racks</span>
+            <span>4 Squat Stands</span>
+            <span>2 Deadlift Platforms</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="equip-card reveal-card" style="--i:2" data-cat="strength">
+        <div class="equip-img">
+          <img src="https://images.unsplash.com/photo-1526506118085-60ce8714f8c5?w=600&q=80" alt="Cable & Machines"/>
+          <span class="equip-badge">Strength</span>
+        </div>
+        <div class="equip-body">
+          <h3>Plate-Loaded &amp; Cable Machines</h3>
+          <p>Hammer Strength plate-loaded machines, dual-cable towers, functional trainers, leg press, hack squat, chest press, lat pulldown and more — covering every muscle group.</p>
+          <div class="equip-specs">
+            <span>12 Cable Machines</span>
+            <span>18 Plate-Loaded</span>
+            <span>10 Selectorised</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- CARDIO -->
+      <div class="equip-card reveal-card" style="--i:3" data-cat="cardio">
+        <div class="equip-img">
+          <img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=600&q=80" alt="Treadmills"/>
+          <span class="equip-badge">Cardio</span>
+        </div>
+        <div class="equip-body">
+          <h3>Treadmills &amp; Running</h3>
+          <p>Life Fitness Platinum Club Series treadmills with speeds up to 22 km/h, incline up to 15%, built-in screens and heart-rate monitoring. Dedicated sprint lane available.</p>
+          <div class="equip-specs">
+            <span>20 Treadmills</span>
+            <span>0–22 km/h Speed</span>
+            <span>15% Max Incline</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="equip-card reveal-card" style="--i:4" data-cat="cardio">
+        <div class="equip-img">
+          <img src="https://images.unsplash.com/photo-1549476464-37392f717541?w=600&q=80" alt="Cycles & Rowers"/>
+          <span class="equip-badge">Cardio</span>
+        </div>
+        <div class="equip-body">
+          <h3>Bikes, Rowers &amp; Ellipticals</h3>
+          <p>Upright &amp; recumbent bikes, Concept2 rowing machines, Ski-Erg machines, and StairMasters — the full cardio arsenal for any fitness level or training style.</p>
+          <div class="equip-specs">
+            <span>15 Cycles</span>
+            <span>8 Rowing Machines</span>
+            <span>10 Ellipticals</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- FUNCTIONAL -->
+      <div class="equip-card reveal-card" style="--i:5" data-cat="functional">
+        <div class="equip-img">
+          <img src="https://images.unsplash.com/photo-1599058945522-28d584b6f0ff?w=600&q=80" alt="Functional Zone"/>
+          <span class="equip-badge">Functional</span>
+        </div>
+        <div class="equip-body">
+          <h3>Functional Training Zone</h3>
+          <p>2,000 sq ft open floor with TRX suspension trainers, battle ropes, slam balls, plyometric boxes, resistance bands, agility ladders, and monkey bars.</p>
+          <div class="equip-specs">
+            <span>12 TRX Stations</span>
+            <span>6 Battle Ropes</span>
+            <span>Plyometric Boxes</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="equip-card reveal-card" style="--i:6" data-cat="functional">
+        <div class="equip-img">
+          <img src="https://images.unsplash.com/photo-1601422407692-ec4eeec1d9b3?w=600&q=80" alt="CrossFit Zone"/>
+          <span class="equip-badge">Functional</span>
+        </div>
+        <div class="equip-body">
+          <h3>CrossFit &amp; HIIT Zone</h3>
+          <p>Dedicated CrossFit rig with pull-up bars, rope climb, rings, box jumps, and GHD machines. Perfect for WODs, circuit training, and metabolic conditioning.</p>
+          <div class="equip-specs">
+            <span>CrossFit Rig</span>
+            <span>Rope Climb</span>
+            <span>GHD Machines</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- RECOVERY -->
+      <div class="equip-card reveal-card" style="--i:7" data-cat="recovery">
+        <div class="equip-img">
+          <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=600&q=80" alt="Yoga & Stretch"/>
+          <span class="equip-badge">Recovery</span>
+        </div>
+        <div class="equip-body">
+          <h3>Yoga &amp; Stretch Studio</h3>
+          <p>A serene 1,200 sq ft dedicated room with premium yoga mats, foam rollers, massage balls, resistance bands, and bolsters. Climate-controlled with acoustic panels.</p>
+          <div class="equip-specs">
+            <span>30-Mat Studio</span>
+            <span>Foam Rollers</span>
+            <span>Climate Controlled</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="equip-card reveal-card" style="--i:8" data-cat="recovery">
+        <div class="equip-img">
+          <img src="https://images.unsplash.com/photo-1540497077202-7c8a3999166f?w=600&q=80" alt="Steam & Sauna"/>
+          <span class="equip-badge">Recovery</span>
+        </div>
+        <div class="equip-body">
+          <h3>Steam Room &amp; Sauna</h3>
+          <p>Separate steam room and dry sauna available to all members post-workout. Proven to reduce muscle soreness, improve circulation, and accelerate recovery.</p>
+          <div class="equip-specs">
+            <span>8-Person Sauna</span>
+            <span>Steam Room</span>
+            <span>Cold Plunge Pool</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══════════ TRAINERS ══════════ -->
+  <section class="section trainers-section" id="trainers">
+    <div class="trainers-bg-img">
+      <img src="https://images.unsplash.com/photo-1574680096145-d05b474e2155?w=1400&q=80" alt="bg"/>
+      <div class="trainers-overlay"></div>
+    </div>
+    <div class="trainers-inner">
+      <div class="section-intro reveal-fade">
+        <p class="section-label">MEET THE TEAM</p>
+        <h2 class="section-heading">Our Expert <span>Trainers</span></h2>
+        <p class="section-sub">Every Gym Bean trainer is certified, experienced, and genuinely passionate about your results. They don't just count reps — they change lives.</p>
+      </div>
+
+      <div class="trainers-grid">
+
+        <div class="trainer-card reveal-card" style="--i:0">
+          <div class="trainer-img">
+            <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=500&q=80" alt="Arjun Menon"/>
+            <div class="trainer-socials">
+              <a href="#">in</a><a href="#">ig</a>
+            </div>
+          </div>
+          <div class="trainer-body">
+            <h3>Arjun Menon</h3>
+            <span class="trainer-role">Head Strength Coach</span>
+            <p>12 years of competitive powerlifting experience. NSCA-CSCS certified. Specialises in progressive overload programming and maximal strength development.</p>
+            <div class="trainer-tags">
+              <span>Powerlifting</span>
+              <span>Strength & Conditioning</span>
+              <span>Olympic Lifting</span>
+            </div>
+            <div class="trainer-certs">
+              <span class="cert">NSCA-CSCS</span>
+              <span class="cert">CPR Certified</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="trainer-card reveal-card" style="--i:1">
+          <div class="trainer-img">
+            <img src="https://images.unsplash.com/photo-1594381898411-846e7d193883?w=500&q=80" alt="Priya Suresh"/>
+            <div class="trainer-socials">
+              <a href="#">in</a><a href="#">ig</a>
+            </div>
+          </div>
+          <div class="trainer-body">
+            <h3>Priya Suresh</h3>
+            <span class="trainer-role">Cardio & HIIT Specialist</span>
+            <p>ACE-certified personal trainer with 8 years focused on fat loss, cardiovascular fitness, and high-intensity interval training. Former national-level sprinter.</p>
+            <div class="trainer-tags">
+              <span>HIIT</span>
+              <span>Fat Loss</span>
+              <span>Endurance</span>
+            </div>
+            <div class="trainer-certs">
+              <span class="cert">ACE-CPT</span>
+              <span class="cert">Nutrition Coach</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="trainer-card reveal-card" style="--i:2">
+          <div class="trainer-img">
+            <img src="https://images.unsplash.com/photo-1567013127542-490d757e51cd?w=500&q=80" alt="Karthik Rajan"/>
+            <div class="trainer-socials">
+              <a href="#">in</a><a href="#">ig</a>
+            </div>
+          </div>
+          <div class="trainer-body">
+            <h3>Karthik Rajan</h3>
+            <span class="trainer-role">Functional Fitness Coach</span>
+            <p>CrossFit Level 2 trainer with expertise in functional movement, mobility correction, and athletic performance. Works extensively with injury rehabilitation.</p>
+            <div class="trainer-tags">
+              <span>CrossFit</span>
+              <span>Mobility</span>
+              <span>Rehabilitation</span>
+            </div>
+            <div class="trainer-certs">
+              <span class="cert">CF-L2</span>
+              <span class="cert">FMS Certified</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="trainer-card reveal-card" style="--i:3">
+          <div class="trainer-img">
+            <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?w=500&q=80" alt="Sneha Iyer"/>
+            <div class="trainer-socials">
+              <a href="#">in</a><a href="#">ig</a>
+            </div>
+          </div>
+          <div class="trainer-body">
+            <h3>Sneha Iyer</h3>
+            <span class="trainer-role">Yoga & Recovery Expert</span>
+            <p>RYT-500 certified yoga instructor with deep expertise in Hatha, Vinyasa, and restorative yoga. Specialises in stress reduction and post-workout recovery protocols.</p>
+            <div class="trainer-tags">
+              <span>Yoga</span>
+              <span>Recovery</span>
+              <span>Mindfulness</span>
+            </div>
+            <div class="trainer-certs">
+              <span class="cert">RYT-500</span>
+              <span class="cert">Meditation Coach</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="trainer-card reveal-card" style="--i:4">
+          <div class="trainer-img">
+            <img src="https://images.unsplash.com/photo-1583454122469-e83bfa3ee751?w=500&q=80" alt="Rahul Nair"/>
+            <div class="trainer-socials">
+              <a href="#">in</a><a href="#">ig</a>
+            </div>
+          </div>
+          <div class="trainer-body">
+            <h3>Rahul Nair</h3>
+            <span class="trainer-role">Nutrition & Body Composition</span>
+            <p>Certified sports nutritionist and personal trainer specialising in body recomposition, muscle gain, and competition prep diet planning for bodybuilders.</p>
+            <div class="trainer-tags">
+              <span>Nutrition</span>
+              <span>Body Recomp</span>
+              <span>Contest Prep</span>
+            </div>
+            <div class="trainer-certs">
+              <span class="cert">ISSN-SNS</span>
+              <span class="cert">ISSA-CPT</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="trainer-card reveal-card" style="--i:5">
+          <div class="trainer-img">
+            <img src="https://images.unsplash.com/photo-1549476464-37392f717541?w=500&q=80" alt="Divya Krishnan"/>
+            <div class="trainer-socials">
+              <a href="#">in</a><a href="#">ig</a>
+            </div>
+          </div>
+          <div class="trainer-body">
+            <h3>Divya Krishnan</h3>
+            <span class="trainer-role">Group Fitness Instructor</span>
+            <p>Zumba, aerobics, and dance fitness expert with 7 years of group class experience. Creates high-energy, inclusive sessions that make fitness feel like a celebration.</p>
+            <div class="trainer-tags">
+              <span>Zumba</span>
+              <span>Aerobics</span>
+              <span>Dance Fitness</span>
+            </div>
+            <div class="trainer-certs">
+              <span class="cert">Zumba Licensed</span>
+              <span class="cert">ACE-GFI</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════ SCHEDULE ══════════ -->
+  <section class="section schedule-section" id="schedule">
+    <div class="section-intro reveal-fade">
+      <p class="section-label">PLAN YOUR VISIT</p>
+      <h2 class="section-heading">Gym <span>Schedule</span></h2>
+      <p class="section-sub">We're open 7 days a week with extended hours so your training fits your lifestyle — early mornings, lunch breaks, or late evenings.</p>
+    </div>
+
+    <!-- Opening Hours -->
+    <div class="hours-grid reveal-fade">
+      <div class="hours-card weekday">
+        <div class="hours-icon">🌅</div>
+        <h3>Monday – Friday</h3>
+        <div class="hours-time">05:00 AM – 11:00 PM</div>
+        <p>18 hours of access on weekdays. Early-morning to late-night sessions available.</p>
+      </div>
+      <div class="hours-card weekend">
+        <div class="hours-icon">🌞</div>
+        <h3>Saturday</h3>
+        <div class="hours-time">06:00 AM – 10:00 PM</div>
+        <p>Weekend warrior or casual training — Saturday is fully staffed all day.</p>
+      </div>
+      <div class="hours-card weekend">
+        <div class="hours-icon">☕</div>
+        <h3>Sunday</h3>
+        <div class="hours-time">07:00 AM – 08:00 PM</div>
+        <p>Active recovery day. Yoga classes and light sessions throughout the day.</p>
+      </div>
+      <div class="hours-card holiday">
+        <div class="hours-icon">🎉</div>
+        <h3>Public Holidays</h3>
+        <div class="hours-time">08:00 AM – 06:00 PM</div>
+        <p>We stay open on most holidays — check our social media for any exceptions.</p>
+      </div>
+    </div>
+
+  
+    
+  </section>
+
+  <!-- ══════════ PARKING ══════════ -->
+  <section class="section parking-section" id="parking">
+    <div class="parking-bg">
+      <img src="https://images.unsplash.com/photo-1506521781263-d8422e82f27a?w=1400&q=80" alt="Parking"/>
+      <div class="parking-overlay"></div>
+    </div>
+    <div class="parking-inner">
+      <div class="section-intro reveal-fade">
+        <p class="section-label">HASSLE-FREE ACCESS</p>
+        <h2 class="section-heading">Parking <span>Facilities</span></h2>
+        <p class="section-sub">We know your time is precious. Gym Bean provides dedicated, secure, and well-lit parking for both cars and bikes — so getting here is never a headache.</p>
+      </div>
+
+      <div class="parking-grid">
+
+        <div class="parking-card reveal-card" style="--i:0">
+          <div class="parking-icon-wrap">
+            <svg width="52" height="52" viewBox="0 0 52 52" fill="none">
+              <rect width="52" height="52" rx="4" fill="rgba(201,169,110,0.12)"/>
+              <path d="M10 36V20l16-8 16 8v16H10z" stroke="#c9a96e" stroke-width="1.5" fill="none"/>
+              <rect x="20" y="26" width="12" height="10" rx="1" stroke="#c9a96e" stroke-width="1.5" fill="none"/>
+              <circle cx="17" cy="34" r="2.5" stroke="#c9a96e" stroke-width="1.5" fill="none"/>
+              <circle cx="35" cy="34" r="2.5" stroke="#c9a96e" stroke-width="1.5" fill="none"/>
+            </svg>
+          </div>
+          <h3>Car Parking</h3>
+          <div class="parking-highlight">150 Spaces</div>
+          <ul class="parking-list">
+            <li>Dedicated multi-level car park adjacent to the gym</li>
+            <li>150 covered, well-lit spaces on 3 floors</li>
+            <li>CCTV surveillance 24/7 across all levels</li>
+            <li>Barrier-controlled entry &amp; exit with number-plate recognition</li>
+            <li>EV charging points available on Ground Floor (8 bays)</li>
+            <li>Disabled-accessible bays on every floor near lift</li>
+            <li>Free parking for all active members during gym hours</li>
+            <li>Drop-off zone at main entrance for quick arrivals</li>
+          </ul>
+        </div>
+
+        <div class="parking-card reveal-card" style="--i:1">
+          <div class="parking-icon-wrap">
+            <svg width="52" height="52" viewBox="0 0 52 52" fill="none">
+              <rect width="52" height="52" rx="4" fill="rgba(201,169,110,0.12)"/>
+              <ellipse cx="26" cy="30" rx="14" ry="8" stroke="#c9a96e" stroke-width="1.5" fill="none"/>
+              <circle cx="17" cy="30" r="3" stroke="#c9a96e" stroke-width="1.5" fill="none"/>
+              <circle cx="35" cy="30" r="3" stroke="#c9a96e" stroke-width="1.5" fill="none"/>
+              <path d="M17 27 L20 18 L32 18 L35 27" stroke="#c9a96e" stroke-width="1.5" fill="none"/>
+              <path d="M22 18 L24 13 L28 13 L30 18" stroke="#c9a96e" stroke-width="1.5" fill="none"/>
+            </svg>
+          </div>
+          <h3>Bike &amp; Two-Wheeler Parking</h3>
+          <div class="parking-highlight">300 Spaces</div>
+          <ul class="parking-list">
+            <li>Spacious two-wheeler bay directly at the gym entrance</li>
+            <li>300 covered slots — the largest in the area</li>
+            <li>Separate zones for motorcycles and bicycles</li>
+            <li>Dedicated cycle stands with D-lock anchor points</li>
+            <li>24-hour CCTV with security guard during peak hours</li>
+            <li>Free and unrestricted access for all members</li>
+            <li>E-bike charging rack with 10 plug points</li>
+            <li>Anti-theft bollards at entry and exit points</li>
+          </ul>
+        </div>
+
+        <div class="parking-card reveal-card" style="--i:2">
+          <div class="parking-icon-wrap">
+            <svg width="52" height="52" viewBox="0 0 52 52" fill="none">
+              <rect width="52" height="52" rx="4" fill="rgba(201,169,110,0.12)"/>
+              <path d="M26 10 L26 42 M10 26 L42 26" stroke="#c9a96e" stroke-width="1.5"/>
+              <circle cx="26" cy="26" r="12" stroke="#c9a96e" stroke-width="1.5" fill="none"/>
+              <circle cx="26" cy="26" r="4" stroke="#c9a96e" stroke-width="1.5" fill="none"/>
+            </svg>
+          </div>
+          <h3>Location &amp; Directions</h3>
+          <div class="parking-highlight">GPS Ready</div>
+          <ul class="parking-list">
+            <li><strong>Address:</strong> 42, Gandhi Nagar Main Road, Villupuram – 605602</li>
+            <li>500 metres from Villupuram Bus Stand</li>
+            <li>1.2 km from Villupuram Railway Station</li>
+            <li>Adjacent to Big Bazaar — easy landmark</li>
+            <li>Auto &amp; cab drop-off zone at the main gate</li>
+            <li>Well-lit access road — safe for late-night arrivals</li>
+            <li>Signboards from all 4 major approach roads</li>
+            <li>Google Maps pin shared via WhatsApp on request</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════ AMENITIES STRIP ══════════ -->
+  <section class="amenities-strip reveal-fade">
+    <div class="amenity"><span>🚿</span><p>Premium Showers</p></div>
+    <div class="amenity"><span>🔒</span><p>Secure Lockers</p></div>
+    <div class="amenity"><span>💧</span><p>Protein Bar Café</p></div>
+    <div class="amenity"><span>📶</span><p>Free Wi-Fi</p></div>
+    <div class="amenity"><span>🎵</span><p>Pro Sound System</p></div>
+    <div class="amenity"><span>❄️</span><p>AC Throughout</p></div>
+    <div class="amenity"><span>🏥</span><p>First Aid Station</p></div>
+    <div class="amenity"><span>📱</span><p>Member App</p></div>
+  </section>
+
+  <!-- ══════════ CTA ══════════ -->
+  <section class="svc-cta reveal-fade">
+    <div class="svc-cta-inner">
+      <p class="section-label">GET STARTED TODAY</p>
+      <h2>Ready To Train At<br/><span>Gym Bean?</span></h2>
+      <p>First 7 days free. Walk in any time during working hours.</p>
+      <div class="cta-btns">
+        <a href="#" class="btn btn-primary">Claim Free Trial</a>
+        <a href="#" class="btn btn-ghost">View Packages</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════ FOOTER ══════════ -->
+  <footer class="footer">
+    <div class="footer-logo">GYM BEAN <span>FITNESS STUDIO</span></div>
+    <p class="footer-tagline">Forge Your Legacy · Est. 2015</p>
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">Culture</a>
+      <a href="services.html">Services</a>
+      <a href="#">Packages</a>
+      <a href="#">Contact</a>
+    </div>
+    <p class="footer-copy">© 2026 Gym Bean Fitness Studio. All rights reserved.</p>
+  </footer>
+
+  <script src="services.js"></script>
+</body>
+</html>

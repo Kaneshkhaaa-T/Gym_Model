@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact — GYM BEAN Fitness Studio</title>
+  <link rel="stylesheet" href="contact.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow+Condensed:wght@300;400;600;700&family=Playfair+Display:ital@1&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- ───────── CURSOR ───────── -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursor-follower"></div>
+
+ 
+
+  <!-- ───────── NAVBAR — exact from home page ───────── -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo"><span>GYM BEAN Fitness Studio</span></div>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="index.html" class="nav-item">Home</a></li>
+      <li><a href="about.html" class="nav-item">About Our Culture</a></li>
+      <li><a href="services.html" class="nav-item">Services</a></li>
+      <li><a href="packages.html" class="nav-item">Packages</a></li>
+      <li><a href="gallery.html" class="nav-item">Gallery</a></li>
+      <li><a href="transformation.html" class="nav-item">Transformation</a></li>
+      <li><a href="contact.html" class="nav-item active">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- ───────── HERO (no eyebrow) ───────── -->
+  <section class="ct-hero">
+    <div class="ct-hero-bg">
+      <img src="https://images.unsplash.com/photo-1574680096145-d05b474e2155?w=1600&q=80" alt="Contact hero" />
+      <div class="ct-hero-overlay"></div>
+    </div>
+    <div class="ct-hero-content">
+      <h1 class="ct-hero-title">
+        <span class="line">LET'S</span>
+        <span class="line gold">TALK.</span>
+      </h1>
+      <p class="ct-hero-sub">Ready to start your journey? Drop your details and our team will reach out within 24 hours.</p>
+    </div>
+    <div class="hero-scroll-indicator">
+      <span>SCROLL</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ───────── MARQUEE ───────── -->
+  <div class="marquee-strip">
+    <div class="marquee-track">
+      <span>GET IN TOUCH &nbsp;·&nbsp;</span>
+      <span>FREE TRIAL &nbsp;·&nbsp;</span>
+      <span>JOIN US &nbsp;·&nbsp;</span>
+      <span>START TODAY &nbsp;·&nbsp;</span>
+      <span>FORGE YOUR LEGACY &nbsp;·&nbsp;</span>
+      <span>GET IN TOUCH &nbsp;·&nbsp;</span>
+      <span>FREE TRIAL &nbsp;·&nbsp;</span>
+      <span>JOIN US &nbsp;·&nbsp;</span>
+      <span>START TODAY &nbsp;·&nbsp;</span>
+      <span>FORGE YOUR LEGACY &nbsp;·&nbsp;</span>
+    </div>
+  </div>
+
+  <!-- ───────── CONTACT MAIN ───────── -->
+  <section class="contact-section" id="contact">
+    <div class="contact-left reveal-fade">
+
+      <!-- Info blocks -->
+      <div class="info-block">
+        <p class="section-label">FIND US</p>
+        <h2 class="section-heading">Get in<br/><span>Touch.</span></h2>
+        <p class="info-sub">We're here to help you pick the right plan, answer your questions, and get you started on the floor.</p>
+      </div>
+
+      <div class="contact-info-grid">
+        <div class="ci-item">
+          <div class="ci-icon">📍</div>
+          <div class="ci-text">
+            <span class="ci-label">Location</span>
+            <span class="ci-val">123 Iron Street, Anna Nagar<br/>Chennai, Tamil Nadu 600040</span>
+          </div>
+        </div>
+        <div class="ci-item">
+          <div class="ci-icon">📞</div>
+          <div class="ci-text">
+            <span class="ci-label">Phone</span>
+            <span class="ci-val">+91 98765 43210</span>
+          </div>
+        </div>
+        <div class="ci-item">
+          <div class="ci-icon">✉️</div>
+          <div class="ci-text">
+            <span class="ci-label">Email</span>
+            <span class="ci-val">kaneshkhaoffl@gmail.com</span>
+          </div>
+        </div>
+        <div class="ci-item">
+          <div class="ci-icon">🕐</div>
+          <div class="ci-text">
+            <span class="ci-label">Hours</span>
+            <span class="ci-val">Mon – Sat: 5 AM – 11 PM<br/>Sunday: 6 AM – 8 PM</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Divider -->
+      <div class="left-divider"></div>
+
+      <!-- Quick stats -->
+      <div class="contact-stats">
+        <div class="cs-item">
+          <span class="cs-val">7</span>
+          <span class="cs-lbl">Day Free Trial</span>
+        </div>
+        <div class="cs-sep"></div>
+        <div class="cs-item">
+          <span class="cs-val">&lt;24h</span>
+          <span class="cs-lbl">Response Time</span>
+        </div>
+        <div class="cs-sep"></div>
+        <div class="cs-item">
+          <span class="cs-val">₹0</span>
+          <span class="cs-lbl">Joining Fee</span>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- ── FORM ── -->
+    <div class="contact-right reveal-fade" style="transition-delay:.15s">
+      <div class="form-header">
+        <p class="section-label">ENQUIRY FORM</p>
+        <p class="form-tagline">Tell us about your goals — we'll do the rest.</p>
+      </div>
+
+      <form class="contact-form" id="contact-form" novalidate>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="fname">First Name <span class="req">*</span></label>
+            <input type="text" id="fname" name="fname" placeholder="Ranjith" required />
+            <span class="field-err" id="err-fname">Please enter your first name.</span>
+          </div>
+          <div class="form-group">
+            <label for="lname">Last Name <span class="req">*</span></label>
+            <input type="text" id="lname" name="lname" placeholder="Kumar" required />
+            <span class="field-err" id="err-lname">Please enter your last name.</span>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="email">Email Address <span class="req">*</span></label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required />
+            <span class="field-err" id="err-email">Please enter a valid email.</span>
+          </div>
+          <div class="form-group">
+            <label for="phone">Phone Number <span class="req">*</span></label>
+            <input type="tel" id="phone" name="phone" placeholder="+91 98765 43210" required />
+            <span class="field-err" id="err-phone">Please enter your phone number.</span>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="age">Age</label>
+            <input type="number" id="age" name="age" placeholder="25" min="14" max="80" />
+          </div>
+          <div class="form-group">
+            <label for="gender">Gender</label>
+            <select id="gender" name="gender">
+              <option value="" disabled selected>Select</option>
+              <option value="Male">Male</option>
+              <option value="Female">Female</option>
+              <option value="Other">Other</option>
+              <option value="Prefer not to say">Prefer not to say</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group full">
+          <label for="goal">Fitness Goal <span class="req">*</span></label>
+          <select id="goal" name="goal" required>
+            <option value="" disabled selected>Select your primary goal</option>
+            <option value="Weight Loss">Weight Loss</option>
+            <option value="Muscle Gain">Muscle Gain / Body Building</option>
+            <option value="Body Recomposition">Body Recomposition</option>
+            <option value="General Fitness">General Fitness</option>
+            <option value="Athletic Performance">Athletic Performance</option>
+            <option value="Yoga & Recovery">Yoga &amp; Recovery</option>
+          </select>
+          <span class="field-err" id="err-goal">Please select your fitness goal.</span>
+        </div>
+
+        <div class="form-group full">
+          <label for="plan">Interested Plan</label>
+          <select id="plan" name="plan">
+            <option value="" disabled selected>Select a plan (optional)</option>
+            <option value="Starter">Starter — ₹2,499 / 3 months</option>
+            <option value="Classic">Classic — ₹3,999 / 3 months</option>
+            <option value="Unlimited">Unlimited — ₹5,499 / 3 months</option>
+            <option value="Beginner Coached">Beginner Coached — ₹6,999 / 3 months</option>
+            <option value="Weight Loss Coached">Weight Loss Coached — ₹8,499 / 3 months</option>
+            <option value="Body Building Coached">Body Building Coached — ₹10,999 / 3 months</option>
+            <option value="Elite Performance">Elite Performance — ₹16,999 / 3 months</option>
+          </select>
+        </div>
+
+        <div class="form-group full">
+          <label for="message">Message / Any Questions</label>
+          <textarea id="message" name="message" rows="4" placeholder="Tell us anything — current fitness level, schedule preferences, medical conditions we should know about…"></textarea>
+        </div>
+
+        <!-- How did you hear -->
+        <div class="form-group full">
+          <label>How did you hear about us?</label>
+          <div class="radio-group">
+            <label class="radio-option">
+              <input type="radio" name="source" value="Instagram" /> Instagram
+            </label>
+            <label class="radio-option">
+              <input type="radio" name="source" value="Google" /> Google
+            </label>
+            <label class="radio-option">
+              <input type="radio" name="source" value="Friend / Referral" /> Friend / Referral
+            </label>
+            <label class="radio-option">
+              <input type="radio" name="source" value="Walk-in" /> Walk-in
+            </label>
+            <label class="radio-option">
+              <input type="radio" name="source" value="Other" /> Other
+            </label>
+          </div>
+        </div>
+
+        <!-- Free trial checkbox -->
+        <div class="form-group full">
+          <label class="checkbox-option">
+            <input type="checkbox" id="free-trial" name="freeTrial" value="Yes" />
+            <span class="check-box"></span>
+            I want to claim my <strong>FREE 7-day trial</strong> (no credit card required)
+          </label>
+        </div>
+
+        <button type="submit" class="submit-btn" id="submit-btn">
+          <span class="btn-text">Send Enquiry</span>
+          <span class="btn-arrow">→</span>
+          <span class="btn-loading" id="btn-loading">Sending…</span>
+        </button>
+
+      </form>
+
+      <!-- Success state -->
+      <div class="form-success" id="form-success">
+        <div class="success-icon">✓</div>
+        <h3>Message Received!</h3>
+        <p>Thank you for reaching out. Our team will contact you within <strong>24 hours</strong>.</p>
+        <p class="success-sub">Check your inbox — we'll send a confirmation to your email shortly.</p>
+        <a href="packages.html" class="btn btn-primary" style="margin-top:24px">Explore Plans</a>
+      </div>
+
+      <!-- Error state -->
+      <div class="form-error-msg" id="form-error-msg">
+        <span>⚠</span> Something went wrong. Please email us directly at <strong>kaneshkhaoffl@gmail.com</strong>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ───────── CTA BANNER ───────── -->
+  <section class="ct-cta reveal-fade">
+    <div class="ct-cta-bg">
+      <img src="https://images.unsplash.com/photo-1517963879433-6ad2b056d712?w=1600&q=80" alt="CTA" />
+      <div class="ct-cta-overlay"></div>
+    </div>
+    <div class="ct-cta-content">
+      <p class="section-label">LIMITED SPOTS</p>
+      <h2>First 7 Days<br/><span>Absolutely Free.</span></h2>
+      <p>No contracts. No credit card. Just show up.</p>
+      <a href="#contact" class="btn btn-primary">Claim Free Trial</a>
+    </div>
+  </section>
+
+  <!-- ───────── FOOTER ───────── -->
+  <footer class="footer">
+    <div class="footer-logo"><span>GYM BEAN Fitness Studio</span></div>
+    <p class="footer-tagline">Forge Your Legacy · Est. 2015</p>
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="packages.html">Packages</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <p class="footer-copy">© 2026 GYM BEAN Fitness Studio Gym. All rights reserved.</p>
+  </footer>
+
+  <!-- EmailJS SDK -->
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <script src="contact.js"></script>
+</body>
+</html>

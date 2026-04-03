@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Transformations — GYM BEAN Fitness Studio</title>
+  <link rel="stylesheet" href="transformation.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow+Condensed:wght@300;400;600;700&family=Playfair+Display:ital@1&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- ───────── CURSOR ───────── -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursor-follower"></div>
+
+
+  <!-- ───────── NAVBAR (exact copy from home page) ───────── -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo"><span>GYM BEAN Fitness Studio</span></div>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="index.html" class="nav-item">Home</a></li>
+      <li><a href="about.html" class="nav-item">About Our Culture</a></li>
+      <li><a href="services.html" class="nav-item">Services</a></li>
+      <li><a href="packages.html" class="nav-item">Packages</a></li>
+      <li><a href="gallery.html" class="nav-item">Gallery</a></li>
+      <li><a href="transformation.html" class="nav-item active">Transformation</a></li>
+      <li><a href="contact.html" class="nav-item">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- ───────── HERO ───────── -->
+  <section class="tf-hero">
+    <div class="tf-hero-bg">
+      <img src="https://images.unsplash.com/photo-1574680096145-d05b474e2155?w=1600&q=80" alt="Transformation hero" />
+      <div class="tf-hero-overlay"></div>
+    </div>
+    <div class="tf-hero-content">
+      <h1 class="tf-hero-title">
+        <span class="line">REAL</span>
+        <span class="gold">RESULTS.</span>
+        <span class="line">REAL PEOPLE.</span>
+      </h1>
+      <p class="tf-hero-sub">Every body tells a story. These are the chapters our members wrote — one rep, one meal, one day at a time.</p>
+    </div>
+    <div class="hero-scroll-indicator">
+      <span>SCROLL</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ───────── MARQUEE ───────── -->
+  <div class="marquee-strip">
+    <div class="marquee-track">
+      <span>BEFORE &nbsp;·&nbsp; </span><span>AFTER &nbsp;·&nbsp;</span>
+      <span>WEIGHT LOSS &nbsp;·&nbsp;</span><span>MUSCLE GAIN &nbsp;·&nbsp;</span>
+      <span>BODY RECOMPOSITION &nbsp;·&nbsp;</span><span>STRENGTH &nbsp;·&nbsp;</span>
+      <span>BEFORE &nbsp;·&nbsp; </span><span>AFTER &nbsp;·&nbsp;</span>
+      <span>WEIGHT LOSS &nbsp;·&nbsp;</span><span>MUSCLE GAIN &nbsp;·&nbsp;</span>
+      <span>BODY RECOMPOSITION &nbsp;·&nbsp;</span><span>STRENGTH &nbsp;·&nbsp;</span>
+    </div>
+  </div>
+
+  <!-- ───────── FILTER TABS ───────── -->
+  <section class="filter-section reveal-fade">
+    <div class="filter-label">FILTER BY GOAL</div>
+    <div class="filter-tabs">
+      <button class="filter-btn active" data-filter="all">All Transformations</button>
+      <button class="filter-btn" data-filter="weight-loss">Weight Loss</button>
+      <button class="filter-btn" data-filter="muscle-gain">Muscle Gain</button>
+      <button class="filter-btn" data-filter="body-recomp">Body Recomposition</button>
+    </div>
+  </section>
+
+  <!-- ───────── TRANSFORMATION GRID ───────── -->
+  <section class="transformations-section" id="transformations">
+
+    <!-- CARD 1 — Weight Loss -->
+    <article class="tf-card reveal-card" style="--i:0" data-category="weight-loss">
+      <div class="tf-card-images">
+        <div class="tf-before">
+          <div class="tf-img-wrap">
+            <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?w=600&q=80" alt="Before" />
+            <div class="tf-img-label">BEFORE</div>
+          </div>
+        </div>
+        <div class="tf-divider-line">
+          <div class="tf-vs">VS</div>
+        </div>
+        <div class="tf-after">
+          <div class="tf-img-wrap">
+            <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=600&q=80" alt="After" />
+            <div class="tf-img-label after-label">AFTER</div>
+          </div>
+        </div>
+      </div>
+      <div class="tf-card-body">
+        <div class="tf-member-row">
+          <div class="tf-avatar">RK</div>
+          <div class="tf-member-info">
+            <span class="tf-name">Ranjith K.</span>
+            <span class="tf-goal-tag">Weight Loss</span>
+          </div>
+          <div class="tf-stars">★★★★★</div>
+        </div>
+        <div class="tf-stats-row">
+          <div class="tf-stat">
+            <span class="tf-stat-val">22<small>kg</small></span>
+            <span class="tf-stat-lbl">Lost</span>
+          </div>
+          <div class="tf-stat-sep"></div>
+          <div class="tf-stat">
+            <span class="tf-stat-val">180<small>days</small></span>
+            <span class="tf-stat-lbl">Duration</span>
+          </div>
+          <div class="tf-stat-sep"></div>
+          <div class="tf-stat">
+            <span class="tf-stat-val">5×<small>/wk</small></span>
+            <span class="tf-stat-lbl">Training</span>
+          </div>
+        </div>
+        <blockquote class="tf-quote">"I never thought I could lose this much. The trainers kept me accountable every single day."</blockquote>
+        <div class="tf-package-block">
+          <div class="tf-pkg-label">PLAN USED</div>
+          <div class="tf-pkg-name">Weight Loss Coached</div>
+          <div class="tf-pkg-details">
+            <span>4 PT sessions / week</span>
+            <span>·</span>
+            <span>Certified Nutritionist</span>
+            <span>·</span>
+            <span>₹8,499 / 3 months</span>
+          </div>
+        </div>
+        <a href="packages.html" class="tf-cta-btn">Get This Plan</a>
+      </div>
+    </article>
+
+    <!-- CARD 2 — Muscle Gain -->
+    <article class="tf-card reveal-card" style="--i:1" data-category="muscle-gain">
+      <div class="tf-card-images">
+        <div class="tf-before">
+          <div class="tf-img-wrap">
+            <img src="https://images.unsplash.com/photo-1526506118085-60ce8714f8c5?w=600&q=80" alt="Before" />
+            <div class="tf-img-label">BEFORE</div>
+          </div>
+        </div>
+        <div class="tf-divider-line">
+          <div class="tf-vs">VS</div>
+        </div>
+        <div class="tf-after">
+          <div class="tf-img-wrap">
+            <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=600&q=80" alt="After" />
+            <div class="tf-img-label after-label">AFTER</div>
+          </div>
+        </div>
+      </div>
+      <div class="tf-card-body">
+        <div class="tf-member-row">
+          <div class="tf-avatar">AM</div>
+          <div class="tf-member-info">
+            <span class="tf-name">Arun M.</span>
+            <span class="tf-goal-tag muscle-tag">Muscle Gain</span>
+          </div>
+          <div class="tf-stars">★★★★★</div>
+        </div>
+        <div class="tf-stats-row">
+          <div class="tf-stat">
+            <span class="tf-stat-val">7<small>kg</small></span>
+            <span class="tf-stat-lbl">Muscle Added</span>
+          </div>
+          <div class="tf-stat-sep"></div>
+          <div class="tf-stat">
+            <span class="tf-stat-val">90<small>days</small></span>
+            <span class="tf-stat-lbl">Duration</span>
+          </div>
+          <div class="tf-stat-sep"></div>
+          <div class="tf-stat">
+            <span class="tf-stat-val">6×<small>/wk</small></span>
+            <span class="tf-stat-lbl">Training</span>
+          </div>
+        </div>
+        <blockquote class="tf-quote">"From skinny to strong in 3 months. The body building program completely changed my physique and confidence."</blockquote>
+        <div class="tf-package-block">
+          <div class="tf-pkg-label">PLAN USED</div>
+          <div class="tf-pkg-name">Body Building Coached</div>
+          <div class="tf-pkg-details">
+            <span>5 PT sessions / week</span>
+            <span>·</span>
+            <span>Advanced Nutrition</span>
+            <span>·</span>
+            <span>₹10,999 / 3 months</span>
+          </div>
+        </div>
+        <a href="packages.html" class="tf-cta-btn trainer-cta">Get This Plan</a>
+      </div>
+    </article>
+
+    <!-- CARD 3 — Body Recomposition -->
+    <article class="tf-card reveal-card" style="--i:2" data-category="body-recomp">
+      <div class="tf-card-images">
+        <div class="tf-before">
+          <div class="tf-img-wrap">
+            <img src="https://images.unsplash.com/photo-1599058917212-d750089bc07e?w=600&q=80" alt="Before" />
+            <div class="tf-img-label">BEFORE</div>
+          </div>
+        </div>
+        <div class="tf-divider-line">
+          <div class="tf-vs">VS</div>
+        </div>
+        <div class="tf-after">
+          <div class="tf-img-wrap">
+            <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=600&q=80" alt="After" />
+            <div class="tf-img-label after-label">AFTER</div>
+          </div>
+        </div>
+      </div>
+      <div class="tf-card-body">
+        <div class="tf-member-row">
+          <div class="tf-avatar">SV</div>
+          <div class="tf-member-info">
+            <span class="tf-name">Sneha V.</span>
+            <span class="tf-goal-tag recomp-tag">Body Recomp</span>
+          </div>
+          <div class="tf-stars">★★★★★</div>
+        </div>
+        <div class="tf-stats-row">
+          <div class="tf-stat">
+            <span class="tf-stat-val">12<small>%</small></span>
+            <span class="tf-stat-lbl">Body Fat ↓</span>
+          </div>
+          <div class="tf-stat-sep"></div>
+          <div class="tf-stat">
+            <span class="tf-stat-val">120<small>days</small></span>
+            <span class="tf-stat-lbl">Duration</span>
+          </div>
+          <div class="tf-stat-sep"></div>
+          <div class="tf-stat">
+            <span class="tf-stat-val">5×<small>/wk</small></span>
+            <span class="tf-stat-lbl">Training</span>
+          </div>
+        </div>
+        <blockquote class="tf-quote">"My weight barely changed but I look completely different. This is what body recomposition actually looks like."</blockquote>
+        <div class="tf-package-block">
+          <div class="tf-pkg-label">PLAN USED</div>
+          <div class="tf-pkg-name">Classic + Beginner Coached</div>
+          <div class="tf-pkg-details">
+            <span>3 PT sessions / week</span>
+            <span>·</span>
+            <span>Basic Diet Plan</span>
+            <span>·</span>
+            <span>₹6,999 / 3 months</span>
+          </div>
+        </div>
+        <a href="packages.html" class="tf-cta-btn">Get This Plan</a>
+      </div>
+    </article>
+
+    <!-- CARD 4 — Weight Loss -->
+    <article class="tf-card reveal-card" style="--i:0" data-category="weight-loss">
+      <div class="tf-card-images">
+        <div class="tf-before">
+          <div class="tf-img-wrap">
+            <img src="https://images.unsplash.com/photo-1590239926044-4131eca1b9d1?w=600&q=80" alt="Before" />
+            <div class="tf-img-label">BEFORE</div>
+          </div>
+        </div>
+        <div class="tf-divider-line">
+          <div class="tf-vs">VS</div>
+        </div>
+        <div class="tf-after">
+          <div class="tf-img-wrap">
+            <img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=600&q=80" alt="After" />
+            <div class="tf-img-label after-label">AFTER</div>
+          </div>
+        </div>
+      </div>
+      <div class="tf-card-body">
+        <div class="tf-member-row">
+          <div class="tf-avatar">PD</div>
+          <div class="tf-member-info">
+            <span class="tf-name">Priya D.</span>
+            <span class="tf-goal-tag">Weight Loss</span>
+          </div>
+          <div class="tf-stars">★★★★★</div>
+        </div>
+        <div class="tf-stats-row">
+          <div class="tf-stat">
+            <span class="tf-stat-val">15<small>kg</small></span>
+            <span class="tf-stat-lbl">Lost</span>
+          </div>
+          <div class="tf-stat-sep"></div>
+          <div class="tf-stat">
+            <span class="tf-stat-val">90<small>days</small></span>
+            <span class="tf-stat-lbl">Duration</span>
+          </div>
+          <div class="tf-stat-sep"></div>
+          <div class="tf-stat">
+            <span class="tf-stat-val">4×<small>/wk</small></span>
+            <span class="tf-stat-lbl">Training</span>
+          </div>
+        </div>
+        <blockquote class="tf-quote">"Best gym in the city. The coaches pushed me past limits I didn't know I had. Worth every rupee."</blockquote>
+        <div class="tf-package-block">
+          <div class="tf-pkg-label">PLAN USED</div>
+          <div class="tf-pkg-name">Weight Loss Coached</div>
+          <div class="tf-pkg-details">
+            <span>4 PT sessions / week</span>
+            <span>·</span>
+            <span>HIIT + Cardio</span>
+            <span>·</span>
+            <span>₹8,499 / 3 months</span>
+          </div>
+        </div>
+        <a href="packages.html" class="tf-cta-btn">Get This Plan</a>
+      </div>
+    </article>
+
+    <!-- CARD 5 — Muscle Gain / Elite -->
+    <article class="tf-card tf-card-featured reveal-card" style="--i:1" data-category="muscle-gain">
+      <div class="tf-featured-badge">⚡ ELITE RESULT</div>
+      <div class="tf-card-images">
+        <div class="tf-before">
+          <div class="tf-img-wrap">
+            <img src="https://images.unsplash.com/photo-1580261450046-d0a30080dc9b?w=600&q=80" alt="Before" />
+            <div class="tf-img-label">BEFORE</div>
+          </div>
+        </div>
+        <div class="tf-divider-line">
+          <div class="tf-vs">VS</div>
+        </div>
+        <div class="tf-after">
+          <div class="tf-img-wrap">
+            <img src="https://images.unsplash.com/photo-1549060279-7e168fcee0c2?w=600&q=80" alt="After" />
+            <div class="tf-img-label after-label">AFTER</div>
+          </div>
+        </div>
+      </div>
+      <div class="tf-card-body">
+        <div class="tf-member-row">
+          <div class="tf-avatar elite-av">KR</div>
+          <div class="tf-member-info">
+            <span class="tf-name">Karthik R.</span>
+            <span class="tf-goal-tag elite-tag">Elite Program</span>
+          </div>
+          <div class="tf-stars">★★★★★</div>
+        </div>
+        <div class="tf-stats-row">
+          <div class="tf-stat">
+            <span class="tf-stat-val">10<small>kg</small></span>
+            <span class="tf-stat-lbl">Muscle Added</span>
+          </div>
+          <div class="tf-stat-sep"></div>
+          <div class="tf-stat">
+            <span class="tf-stat-val">90<small>days</small></span>
+            <span class="tf-stat-lbl">Duration</span>
+          </div>
+          <div class="tf-stat-sep"></div>
+          <div class="tf-stat">
+            <span class="tf-stat-val">6×<small>/wk</small></span>
+            <span class="tf-stat-lbl">Training</span>
+          </div>
+        </div>
+        <blockquote class="tf-quote">"The Elite Performance plan is in a league of its own. Daily trainer, personal nutritionist — complete transformation in 3 months."</blockquote>
+        <div class="tf-package-block elite-block">
+          <div class="tf-pkg-label">PLAN USED</div>
+          <div class="tf-pkg-name">Elite Performance Coached</div>
+          <div class="tf-pkg-details">
+            <span>Daily PT sessions</span>
+            <span>·</span>
+            <span>Sports Nutritionist</span>
+            <span>·</span>
+            <span>₹16,999 / 3 months</span>
+          </div>
+        </div>
+        <a href="packages.html" class="tf-cta-btn elite-cta">Get Elite Plan</a>
+      </div>
+    </article>
+
+    <!-- CARD 6 — Body Recomp -->
+    <article class="tf-card reveal-card" style="--i:2" data-category="body-recomp">
+      <div class="tf-card-images">
+        <div class="tf-before">
+          <div class="tf-img-wrap">
+            <img src="https://images.unsplash.com/photo-1517963879433-6ad2b056d712?w=600&q=80" alt="Before" />
+            <div class="tf-img-label">BEFORE</div>
+          </div>
+        </div>
+        <div class="tf-divider-line">
+          <div class="tf-vs">VS</div>
+        </div>
+        <div class="tf-after">
+          <div class="tf-img-wrap">
+            <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=600&q=80" alt="After" />
+            <div class="tf-img-label after-label">AFTER</div>
+          </div>
+        </div>
+      </div>
+      <div class="tf-card-body">
+        <div class="tf-member-row">
+          <div class="tf-avatar">NB</div>
+          <div class="tf-member-info">
+            <span class="tf-name">Nisha B.</span>
+            <span class="tf-goal-tag recomp-tag">Body Recomp</span>
+          </div>
+          <div class="tf-stars">★★★★★</div>
+        </div>
+        <div class="tf-stats-row">
+          <div class="tf-stat">
+            <span class="tf-stat-val">8<small>%</small></span>
+            <span class="tf-stat-lbl">Body Fat ↓</span>
+          </div>
+          <div class="tf-stat-sep"></div>
+          <div class="tf-stat">
+            <span class="tf-stat-val">150<small>days</small></span>
+            <span class="tf-stat-lbl">Duration</span>
+          </div>
+          <div class="tf-stat-sep"></div>
+          <div class="tf-stat">
+            <span class="tf-stat-val">5×<small>/wk</small></span>
+            <span class="tf-stat-lbl">Training</span>
+          </div>
+        </div>
+        <blockquote class="tf-quote">"The nutrition counseling on top of the training made all the difference. I recommend this to everyone."</blockquote>
+        <div class="tf-package-block">
+          <div class="tf-pkg-label">PLAN USED</div>
+          <div class="tf-pkg-name">Unlimited + Nutrition Add-on</div>
+          <div class="tf-pkg-details">
+            <span>Unlimited Access</span>
+            <span>·</span>
+            <span>Monthly Assessment</span>
+            <span>·</span>
+            <span>₹5,499 / 3 months</span>
+          </div>
+        </div>
+        <a href="packages.html" class="tf-cta-btn">Get This Plan</a>
+      </div>
+    </article>
+
+  </section>
+
+  <!-- ───────── TIMELINE ───────── -->
+  <section class="timeline-section reveal-fade">
+    <div class="timeline-header">
+      <p class="section-label">HOW LONG DOES IT TAKE</p>
+      <h2 class="section-heading">Your <span>Transformation</span> Timeline</h2>
+      <p class="section-sub">Every journey is different, but here's what most members experience week by week.</p>
+    </div>
+    <div class="timeline-track">
+      <div class="timeline-item reveal-card" style="--i:0">
+        <div class="tl-number">30</div>
+        <div class="tl-unit">days</div>
+        <div class="tl-connector"></div>
+        <div class="tl-content">
+          <h4>Foundation Built</h4>
+          <p>Habits form, energy improves, first visible changes in posture and tone. 2–4 kg reduction begins.</p>
+        </div>
+      </div>
+      <div class="timeline-item reveal-card" style="--i:1">
+        <div class="tl-number">60</div>
+        <div class="tl-unit">days</div>
+        <div class="tl-connector"></div>
+        <div class="tl-content">
+          <h4>Momentum Peaks</h4>
+          <p>Strength increases noticeably. Cardio endurance up 40%. Friends start asking what you changed.</p>
+        </div>
+      </div>
+      <div class="timeline-item reveal-card" style="--i:2">
+        <div class="tl-number">90</div>
+        <div class="tl-unit">days</div>
+        <div class="tl-connector"></div>
+        <div class="tl-content">
+          <h4>Visible Transformation</h4>
+          <p>6–15 kg lost or 4–7 kg muscle added depending on your goal. Body composition measurably changed.</p>
+        </div>
+      </div>
+      <div class="timeline-item reveal-card" style="--i:3">
+        <div class="tl-number">180</div>
+        <div class="tl-unit">days</div>
+        <div class="tl-connector last-connector"></div>
+        <div class="tl-content">
+          <h4>Complete Overhaul</h4>
+          <p>15–25 kg transformation, new lifestyle locked in, competing or at peak athletic condition.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────── PACKAGES QUICK VIEW ───────── -->
+  <section class="pkg-quick-section reveal-fade">
+    <div class="pkg-quick-header">
+      <p class="section-label">PICK YOUR PLAN</p>
+      <h2 class="section-heading">Plans That <span>Deliver</span></h2>
+      <p class="section-sub">Choose the package that matches your transformation goal and timeline.</p>
+    </div>
+    <div class="pkg-quick-grid">
+      <div class="pkg-quick-card reveal-card" style="--i:0">
+        <div class="pq-icon">🔥</div>
+        <h3>Weight Loss</h3>
+        <p class="pq-plan">Weight Loss Coached</p>
+        <div class="pq-duration">90 – 180 days</div>
+        <ul class="pq-points">
+          <li>4 PT sessions / week</li>
+          <li>HIIT + cardio program</li>
+          <li>Certified nutritionist</li>
+          <li>Weekly tracking</li>
+        </ul>
+        <div class="pq-price">From ₹8,499 <span>/ 3 months</span></div>
+        <a href="packages.html" class="pq-btn">View Plan</a>
+      </div>
+      <div class="pkg-quick-card reveal-card" style="--i:1">
+        <div class="pq-icon">💪</div>
+        <h3>Muscle Building</h3>
+        <p class="pq-plan">Body Building Coached</p>
+        <div class="pq-duration">90 – 120 days</div>
+        <ul class="pq-points">
+          <li>5 PT sessions / week</li>
+          <li>Hypertrophy program</li>
+          <li>Advanced nutrition plan</li>
+          <li>Weekly body analysis</li>
+        </ul>
+        <div class="pq-price">From ₹10,999 <span>/ 3 months</span></div>
+        <a href="packages.html" class="pq-btn trainer-pq-btn">View Plan</a>
+      </div>
+      <div class="pkg-quick-card reveal-card" style="--i:2">
+        <div class="pq-icon">⚡</div>
+        <h3>Elite Performance</h3>
+        <p class="pq-plan">Elite Performance Coached</p>
+        <div class="pq-duration">90 days</div>
+        <ul class="pq-points">
+          <li>Daily PT availability</li>
+          <li>Dedicated nutritionist</li>
+          <li>Full contest prep</li>
+          <li>Daily performance tracking</li>
+        </ul>
+        <div class="pq-price">From ₹16,999 <span>/ 3 months</span></div>
+        <a href="packages.html" class="pq-btn elite-pq-btn">View Plan</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────── CTA BANNER ───────── -->
+  <section class="tf-cta-banner reveal-fade">
+    <div class="tf-cta-bg">
+      <img src="https://images.unsplash.com/photo-1517963879433-6ad2b056d712?w=1600&q=80" alt="CTA" />
+      <div class="tf-cta-overlay"></div>
+    </div>
+    <div class="tf-cta-content">
+      <p class="section-label">START YOUR STORY</p>
+      <h2>Your Transformation<br/><span>Begins Today.</span></h2>
+      <p>First 7 days free. No credit card required.</p>
+      <div class="tf-cta-btns">
+        <a href="#contact" class="btn btn-primary">Claim Free Trial</a>
+        <a href="packages.html" class="btn btn-ghost">See All Plans</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────── FOOTER ───────── -->
+  <footer class="footer">
+    <div class="footer-logo"><span>GYM BEAN Fitness Studio</span></div>
+    <p class="footer-tagline">Forge Your Legacy · Est. 2015</p>
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="packages.html">Packages</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <p class="footer-copy">© 2026 GYM BEAN Fitness Studio Gym. All rights reserved.</p>
+  </footer>
+
+  <script src="transformation.js"></script>
+</body>
+</html>
